@@ -6,24 +6,22 @@ lastmod: "2021-10-07T16:58:18.671Z"
 draft: false
 categories: ["Soup"]
 aliases: ["/2018/11/chelseys-tomato-soup.html"]
-featured_image: "screenshot_1521.png"
+featured_image: "tomato-soup.jpg"
 description: "Chelsey's Tomato Soup recipe."
 ---
 
-In San Antonio, Chelsey served us a delicious homemade tomato soup! She told me how she made it, and I found a similar [coconut-milk based tomato soup](http://www.wholelivinglauren.com/new-blog/2014/9/29/tomato-coconut-chickpea-soup) recipe on the web. What I really liked about Chelsey's was that the base was pureed, but there were still chunks of tomato and kale to give it some texture.
-
-Serve with crackers or fresh bread or garlic bread, or top with fresh bread croutons. You could also try adding pasta (gnocchi?) or veggie dumplings to the soup, too.
+In San Antonio, Chelsey served us a delicious homemade tomato soup! She told me how she made it, and I found a similar [coconut-milk based tomato soup](http://www.wholelivinglauren.com/new-blog/2014/9/29/tomato-coconut-chickpea-soup) recipe on the web, but I prefer it with cashew cream. I like that the base was pureed, but there were still chunks to give it some texture. Serve with crackers or fresh bread or garlic bread, or top with fresh bread croutons.
 
 ## Ingredients
 
-- 4 cups fresh tomatoes, chopped
+- 4 C fresh tomatoes, chopped (or 3 cans diced)
 - 2 cloves garlic, chopped
 - 1-2 celery stalks (optional)
 - 1 onion, chopped
 - 1-2 carrots, chopped
 - 1 T canola oil
-- 4 cups vegetable broth
-- 1 cup cashews, soaked - or 1 C coconut cream
+- 4 C vegetable broth
+- 1 C cashews, soaked - or 1 C coconut cream
 - 1/3 cup nutritional yeast
 - 1 T balsamic vinegar
 - (optional) kale (a few leaves, chopped)
@@ -39,21 +37,21 @@ Serve with crackers or fresh bread or garlic bread, or top with fresh bread crou
 ### Garnish (optional)
 
 - Fresh basil or other herbs
-- Fresh bread croutons (seasoned with garlic and toasted)
+- Fresh bread croutons (toss bread cubes in a little olive oil & herbs, and toast in oven)
 
 ## Instructions
 
-If using cashews rather than coconut cream for creaminess, soak the cashews in water an hour or two ahead of time if possible (if not, it will still work!)
+Soak the cashews in water ahead of time if possible (if not, it will still work!)
 
-Chelsey suggests pre-roasting fresh tomatoes tomato, onion, carrot, and garlic in the oven to get it sweet. Alternately in a soup pot, saute the onion, carrots, and garlic in oil for about 10 minutes to soften.
+Chelsey pre-roasted fresh tomatoes tomato, onion, carrot, and garlic in the oven to get it sweet. Alternately in a soup pot, saute the onion, carrots, and garlic in oil for about 10 minutes to soften.
 
 Add spices and cook for a couple minutes, stirring frequently.
 
 Add vegetable broth and tomatoes, and bring to a boil. Turn off and let cool and then puree with hand blender (course is okay).
 
-Add chopped kale (if using)  and simmer over medium heat for about 10 minutes.
+Add chopped kale (if using) and simmer over medium heat for about 10 minutes.
 
-If using cashews, puree them in a food processor or powerful blender (want very smooth, no tiny chunks)
+If using cashews, puree them in a food processor.
 
 Add cashew milk or coconut milk (whichever you're using).
 
@@ -61,4 +59,4 @@ Add salt, nutritional yeast, and vinegar. Simmer a 5 more minutes.
 
 Blend in fresh chopped basil!
 
-Garnish with pepper and any other fresh herbs, and serve!
+Garnish with pepper, fresh herbs, and/or croutons, and serve!
