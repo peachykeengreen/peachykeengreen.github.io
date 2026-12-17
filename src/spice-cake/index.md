@@ -1,5 +1,5 @@
 ---
-title: "Spice Cake - with optional Pumpkin and Cream Cheese Frosting"
+title: "Spice Cake - with Variations"
 slug: "spice-cake"
 date: "2022-01-25T06:53:00Z"
 lastmod: "2026-01-05T16:14:57.692Z"
@@ -7,7 +7,7 @@ draft: false
 categories: ["Dessert"]
 aliases: ["/2022/01/spice-cake.html"]
 featured_image: "spice-cake-img-1.jpg"
-description: "Spice Cake - with optional Pumpkin and Cream Cheese Frosting recipe."
+description: "Spice Cake - with variations and optional frosting recipe."
 ---
 
 For our acappella rehearsal, Harold's wife Chris served this delicious, easy spice cake without frosting. The recipe came from her kids elementary class, made vegan so more kids could eat it. It's delish without any frosting, and I've made it as muffins, too.
@@ -46,11 +46,11 @@ For cream cheese flavor, try
 - 6 oz Miyoko's plant-based cream cheese
 - 4 oz Miyoko's vegan butter
 
-### Variations
+### Variations!
 
-Cranberry Orange version: Use 2T orange zest and dried cranberries in place of spices, drizzle powdered sugar frosting w/orange zest
+Cranberry Orange cake: Use 2T orange zest and dried cranberries in place of spices, drizzle powdered sugar frosting w/orange zest
 
-Chocolate version: Use white sugar instead of brown and 1/2 C cocoa in place of spices; frosting not needed
+Chocolate cake: Use white sugar instead of brown and 1/2 C cocoa in place of spices; frosting not needed
 
 ## Instructions
 
